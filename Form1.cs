@@ -21,5 +21,16 @@ namespace Box_house
         {
 
         }
+
+        private void btnControleVendasProd_Click(object sender, EventArgs e)
+        {
+            Vendas formVendas = new Vendas();
+            formVendas.ShowDialog();
+        }
+
+        private void btnCadastrarClientes_Click(object sender, EventArgs e)
+        {
+            
+        }
     }
 }

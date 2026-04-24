@@ -6,8 +6,16 @@ using System.Threading.Tasks;
 
 namespace Box_house
 {
-    internal class Produtos
+    public class Produtos
     {
-     public 
+        public string NomeProduto { get; set; }
+        public double ValorProduto { get; set; }
+    
+
+    public Produtos(string nomeproduto, double valorProduto)
+        {
+            NomeProduto = nomeproduto;
+            ValorProduto = valorProduto;
+        }
     }
 }

@@ -1,0 +1,13 @@
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.csproj.AssemblyReference.cache
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.Form1.resources
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.FormClientes.resources
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.FormEntrega.resources
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.Properties.Resources.resources
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.Vendas.resources
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.csproj.GenerateResource.cache
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.csproj.CoreCompileInputs.cache
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\bin\Debug\Box_house.exe.config
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\bin\Debug\Box_house.exe
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\bin\Debug\Box_house.pdb
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.exe
+C:\Users\ana.mafecchio\source\repos\Box_house\Box_house\obj\Debug\Box_house.pdb

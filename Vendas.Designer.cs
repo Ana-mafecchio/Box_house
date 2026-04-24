@@ -29,26 +29,26 @@
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.btn = new System.Windows.Forms.Button();
-            this.numericUpDown1 = new System.Windows.Forms.NumericUpDown();
+            this.btnAdicionarProduto = new System.Windows.Forms.Button();
+            this.numQntdproduto = new System.Windows.Forms.NumericUpDown();
             this.lbQntdLugarIndicado = new System.Windows.Forms.Label();
             this.lbProdutoLugarIndicador = new System.Windows.Forms.Label();
             this.cbProduto = new System.Windows.Forms.ComboBox();
             this.gbGrupoItensPedidos = new System.Windows.Forms.GroupBox();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.dgvItensdeVenda = new System.Windows.Forms.DataGridView();
             this.btnFinalizarPedido = new System.Windows.Forms.Button();
             this.lbTotalPedido = new System.Windows.Forms.Label();
             this.lbResultadoPedido = new System.Windows.Forms.Label();
             this.groupBox1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numQntdproduto)).BeginInit();
             this.gbGrupoItensPedidos.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvItensdeVenda)).BeginInit();
             this.SuspendLayout();
             // 
             // groupBox1
             // 
-            this.groupBox1.Controls.Add(this.btn);
-            this.groupBox1.Controls.Add(this.numericUpDown1);
+            this.groupBox1.Controls.Add(this.btnAdicionarProduto);
+            this.groupBox1.Controls.Add(this.numQntdproduto);
             this.groupBox1.Controls.Add(this.lbQntdLugarIndicado);
             this.groupBox1.Controls.Add(this.lbProdutoLugarIndicador);
             this.groupBox1.Controls.Add(this.cbProduto);
@@ -59,21 +59,32 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Seleção de Produto";
             // 
-            // btn
+            // btnAdicionarProduto
             // 
-            this.btn.Location = new System.Drawing.Point(695, 123);
-            this.btn.Name = "btn";
-            this.btn.Size = new System.Drawing.Size(75, 23);
-            this.btn.TabIndex = 4;
-            this.btn.Text = "Adicionar Item";
-            this.btn.UseVisualStyleBackColor = true;
+            this.btnAdicionarProduto.Location = new System.Drawing.Point(695, 123);
+            this.btnAdicionarProduto.Name = "btnAdicionarProduto";
+            this.btnAdicionarProduto.Size = new System.Drawing.Size(75, 23);
+            this.btnAdicionarProduto.TabIndex = 4;
+            this.btnAdicionarProduto.Text = "Adicionar Item";
+            this.btnAdicionarProduto.UseVisualStyleBackColor = true;
+            this.btnAdicionarProduto.Click += new System.EventHandler(this.btn_Click);
             // 
-            // numericUpDown1
+            // numQntdproduto
             // 
-            this.numericUpDown1.Location = new System.Drawing.Point(84, 73);
-            this.numericUpDown1.Name = "numericUpDown1";
-            this.numericUpDown1.Size = new System.Drawing.Size(120, 20);
-            this.numericUpDown1.TabIndex = 3;
+            this.numQntdproduto.Location = new System.Drawing.Point(84, 73);
+            this.numQntdproduto.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
+            this.numQntdproduto.Name = "numQntdproduto";
+            this.numQntdproduto.Size = new System.Drawing.Size(120, 20);
+            this.numQntdproduto.TabIndex = 3;
+            this.numQntdproduto.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            0});
             // 
             // lbQntdLugarIndicado
             // 
@@ -97,6 +108,10 @@
             // cbProduto
             // 
             this.cbProduto.FormattingEnabled = true;
+            this.cbProduto.Items.AddRange(new object[] {
+            "ração",
+            "brinquedo",
+            "coleira"});
             this.cbProduto.Location = new System.Drawing.Point(84, 36);
             this.cbProduto.Name = "cbProduto";
             this.cbProduto.Size = new System.Drawing.Size(593, 21);
@@ -104,7 +119,7 @@
             // 
             // gbGrupoItensPedidos
             // 
-            this.gbGrupoItensPedidos.Controls.Add(this.dataGridView1);
+            this.gbGrupoItensPedidos.Controls.Add(this.dgvItensdeVenda);
             this.gbGrupoItensPedidos.Location = new System.Drawing.Point(12, 197);
             this.gbGrupoItensPedidos.Name = "gbGrupoItensPedidos";
             this.gbGrupoItensPedidos.Size = new System.Drawing.Size(770, 197);
@@ -112,13 +127,13 @@
             this.gbGrupoItensPedidos.TabStop = false;
             this.gbGrupoItensPedidos.Text = "Itens do Pedido";
             // 
-            // dataGridView1
+            // dgvItensdeVenda
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(6, 19);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(758, 172);
-            this.dataGridView1.TabIndex = 0;
+            this.dgvItensdeVenda.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvItensdeVenda.Location = new System.Drawing.Point(6, 19);
+            this.dgvItensdeVenda.Name = "dgvItensdeVenda";
+            this.dgvItensdeVenda.Size = new System.Drawing.Size(758, 172);
+            this.dgvItensdeVenda.TabIndex = 0;
             // 
             // btnFinalizarPedido
             // 
@@ -163,9 +178,9 @@
             this.Text = "Vendas";
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.numericUpDown1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.numQntdproduto)).EndInit();
             this.gbGrupoItensPedidos.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvItensdeVenda)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -174,14 +189,14 @@
         #endregion
 
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.Button btn;
-        private System.Windows.Forms.NumericUpDown numericUpDown1;
+        private System.Windows.Forms.Button btnAdicionarProduto;
+        private System.Windows.Forms.NumericUpDown numQntdproduto;
         private System.Windows.Forms.Label lbQntdLugarIndicado;
         private System.Windows.Forms.Label lbProdutoLugarIndicador;
         private System.Windows.Forms.ComboBox cbProduto;
         private System.Windows.Forms.GroupBox gbGrupoItensPedidos;
         private System.Windows.Forms.Button btnFinalizarPedido;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView dgvItensdeVenda;
         private System.Windows.Forms.Label lbTotalPedido;
         private System.Windows.Forms.Label lbResultadoPedido;
     }

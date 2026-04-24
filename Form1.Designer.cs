@@ -43,6 +43,7 @@
             this.btnControleVendasProd.TabIndex = 0;
             this.btnControleVendasProd.Text = "Nova Venda";
             this.btnControleVendasProd.UseVisualStyleBackColor = true;
+            this.btnControleVendasProd.Click += new System.EventHandler(this.btnControleVendasProd_Click);
             // 
             // btnCadastrarClientes
             // 
@@ -53,6 +54,7 @@
             this.btnCadastrarClientes.TabIndex = 1;
             this.btnCadastrarClientes.Text = "Cadastrar Clientes";
             this.btnCadastrarClientes.UseVisualStyleBackColor = true;
+            this.btnCadastrarClientes.Click += new System.EventHandler(this.btnCadastrarClientes_Click);
             // 
             // btnControleEntregas
             // 
