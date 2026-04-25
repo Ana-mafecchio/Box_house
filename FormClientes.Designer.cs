@@ -29,15 +29,15 @@
         private void InitializeComponent()
         {
             this.gbSeleçaoCadastroCliente = new System.Windows.Forms.GroupBox();
-            this.lbNomedoCliente = new System.Windows.Forms.Label();
-            this.lbTelefoneCliente = new System.Windows.Forms.Label();
-            this.lbNomedoPet = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.mtbTelefoneCliente = new System.Windows.Forms.MaskedTextBox();
-            this.btnSalvarCliente = new System.Windows.Forms.Button();
-            this.btnLimparCampos = new System.Windows.Forms.Button();
             this.btnBuscarNome = new System.Windows.Forms.Button();
+            this.btnLimparCampos = new System.Windows.Forms.Button();
+            this.btnSalvarCliente = new System.Windows.Forms.Button();
+            this.mtbTelefoneCliente = new System.Windows.Forms.MaskedTextBox();
+            this.tbNomedoPet = new System.Windows.Forms.TextBox();
+            this.tbNomedoCliente = new System.Windows.Forms.TextBox();
+            this.lbNomedoPet = new System.Windows.Forms.Label();
+            this.lbTelefoneCliente = new System.Windows.Forms.Label();
+            this.lbNomedoCliente = new System.Windows.Forms.Label();
             this.gbSeleçãoListaCliente = new System.Windows.Forms.GroupBox();
             this.dgvTelaClienteCadastrado = new System.Windows.Forms.DataGridView();
             this.gbSeleçaoCadastroCliente.SuspendLayout();
@@ -51,8 +51,8 @@
             this.gbSeleçaoCadastroCliente.Controls.Add(this.btnLimparCampos);
             this.gbSeleçaoCadastroCliente.Controls.Add(this.btnSalvarCliente);
             this.gbSeleçaoCadastroCliente.Controls.Add(this.mtbTelefoneCliente);
-            this.gbSeleçaoCadastroCliente.Controls.Add(this.textBox2);
-            this.gbSeleçaoCadastroCliente.Controls.Add(this.textBox1);
+            this.gbSeleçaoCadastroCliente.Controls.Add(this.tbNomedoPet);
+            this.gbSeleçaoCadastroCliente.Controls.Add(this.tbNomedoCliente);
             this.gbSeleçaoCadastroCliente.Controls.Add(this.lbNomedoPet);
             this.gbSeleçaoCadastroCliente.Controls.Add(this.lbTelefoneCliente);
             this.gbSeleçaoCadastroCliente.Controls.Add(this.lbNomedoCliente);
@@ -63,23 +63,57 @@
             this.gbSeleçaoCadastroCliente.TabStop = false;
             this.gbSeleçaoCadastroCliente.Text = "Cadastro de Novo Cliente";
             // 
-            // lbNomedoCliente
+            // btnBuscarNome
             // 
-            this.lbNomedoCliente.AutoSize = true;
-            this.lbNomedoCliente.Location = new System.Drawing.Point(6, 16);
-            this.lbNomedoCliente.Name = "lbNomedoCliente";
-            this.lbNomedoCliente.Size = new System.Drawing.Size(38, 13);
-            this.lbNomedoCliente.TabIndex = 0;
-            this.lbNomedoCliente.Text = "Nome:";
+            this.btnBuscarNome.Location = new System.Drawing.Point(421, 149);
+            this.btnBuscarNome.Name = "btnBuscarNome";
+            this.btnBuscarNome.Size = new System.Drawing.Size(195, 29);
+            this.btnBuscarNome.TabIndex = 8;
+            this.btnBuscarNome.Text = "Buscar por Nome";
+            this.btnBuscarNome.UseVisualStyleBackColor = true;
+            this.btnBuscarNome.Click += new System.EventHandler(this.btnBuscarNome_Click);
             // 
-            // lbTelefoneCliente
+            // btnLimparCampos
             // 
-            this.lbTelefoneCliente.AutoSize = true;
-            this.lbTelefoneCliente.Location = new System.Drawing.Point(6, 47);
-            this.lbTelefoneCliente.Name = "lbTelefoneCliente";
-            this.lbTelefoneCliente.Size = new System.Drawing.Size(52, 13);
-            this.lbTelefoneCliente.TabIndex = 1;
-            this.lbTelefoneCliente.Text = "Telefone:";
+            this.btnLimparCampos.Location = new System.Drawing.Point(210, 149);
+            this.btnLimparCampos.Name = "btnLimparCampos";
+            this.btnLimparCampos.Size = new System.Drawing.Size(205, 29);
+            this.btnLimparCampos.TabIndex = 7;
+            this.btnLimparCampos.Text = "Limpar Campos";
+            this.btnLimparCampos.UseVisualStyleBackColor = true;
+            this.btnLimparCampos.Click += new System.EventHandler(this.btnLimparCampos_Click);
+            // 
+            // btnSalvarCliente
+            // 
+            this.btnSalvarCliente.Location = new System.Drawing.Point(9, 149);
+            this.btnSalvarCliente.Name = "btnSalvarCliente";
+            this.btnSalvarCliente.Size = new System.Drawing.Size(195, 29);
+            this.btnSalvarCliente.TabIndex = 6;
+            this.btnSalvarCliente.Text = "Salvar Cliente";
+            this.btnSalvarCliente.UseVisualStyleBackColor = true;
+            this.btnSalvarCliente.Click += new System.EventHandler(this.btnSalvarCliente_Click);
+            // 
+            // mtbTelefoneCliente
+            // 
+            this.mtbTelefoneCliente.Location = new System.Drawing.Point(112, 47);
+            this.mtbTelefoneCliente.Mask = "(99) 00000-0000";
+            this.mtbTelefoneCliente.Name = "mtbTelefoneCliente";
+            this.mtbTelefoneCliente.Size = new System.Drawing.Size(100, 20);
+            this.mtbTelefoneCliente.TabIndex = 5;
+            // 
+            // tbNomedoPet
+            // 
+            this.tbNomedoPet.Location = new System.Drawing.Point(112, 79);
+            this.tbNomedoPet.Name = "tbNomedoPet";
+            this.tbNomedoPet.Size = new System.Drawing.Size(457, 20);
+            this.tbNomedoPet.TabIndex = 4;
+            // 
+            // tbNomedoCliente
+            // 
+            this.tbNomedoCliente.Location = new System.Drawing.Point(111, 16);
+            this.tbNomedoCliente.Name = "tbNomedoCliente";
+            this.tbNomedoCliente.Size = new System.Drawing.Size(458, 20);
+            this.tbNomedoCliente.TabIndex = 3;
             // 
             // lbNomedoPet
             // 
@@ -90,54 +124,23 @@
             this.lbNomedoPet.TabIndex = 2;
             this.lbNomedoPet.Text = "Nome do Pet:";
             // 
-            // textBox1
+            // lbTelefoneCliente
             // 
-            this.textBox1.Location = new System.Drawing.Point(111, 16);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(458, 20);
-            this.textBox1.TabIndex = 3;
+            this.lbTelefoneCliente.AutoSize = true;
+            this.lbTelefoneCliente.Location = new System.Drawing.Point(6, 47);
+            this.lbTelefoneCliente.Name = "lbTelefoneCliente";
+            this.lbTelefoneCliente.Size = new System.Drawing.Size(52, 13);
+            this.lbTelefoneCliente.TabIndex = 1;
+            this.lbTelefoneCliente.Text = "Telefone:";
             // 
-            // textBox2
+            // lbNomedoCliente
             // 
-            this.textBox2.Location = new System.Drawing.Point(112, 79);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(457, 20);
-            this.textBox2.TabIndex = 4;
-            // 
-            // mtbTelefoneCliente
-            // 
-            this.mtbTelefoneCliente.Location = new System.Drawing.Point(112, 47);
-            this.mtbTelefoneCliente.Mask = "(99) 00000-0000";
-            this.mtbTelefoneCliente.Name = "mtbTelefoneCliente";
-            this.mtbTelefoneCliente.Size = new System.Drawing.Size(100, 20);
-            this.mtbTelefoneCliente.TabIndex = 5;
-            // 
-            // btnSalvarCliente
-            // 
-            this.btnSalvarCliente.Location = new System.Drawing.Point(9, 149);
-            this.btnSalvarCliente.Name = "btnSalvarCliente";
-            this.btnSalvarCliente.Size = new System.Drawing.Size(195, 29);
-            this.btnSalvarCliente.TabIndex = 6;
-            this.btnSalvarCliente.Text = "Salvar Cliente";
-            this.btnSalvarCliente.UseVisualStyleBackColor = true;
-            // 
-            // btnLimparCampos
-            // 
-            this.btnLimparCampos.Location = new System.Drawing.Point(210, 149);
-            this.btnLimparCampos.Name = "btnLimparCampos";
-            this.btnLimparCampos.Size = new System.Drawing.Size(205, 29);
-            this.btnLimparCampos.TabIndex = 7;
-            this.btnLimparCampos.Text = "Limpar Campos";
-            this.btnLimparCampos.UseVisualStyleBackColor = true;
-            // 
-            // btnBuscarNome
-            // 
-            this.btnBuscarNome.Location = new System.Drawing.Point(421, 149);
-            this.btnBuscarNome.Name = "btnBuscarNome";
-            this.btnBuscarNome.Size = new System.Drawing.Size(195, 29);
-            this.btnBuscarNome.TabIndex = 8;
-            this.btnBuscarNome.Text = "Buscar por Nome";
-            this.btnBuscarNome.UseVisualStyleBackColor = true;
+            this.lbNomedoCliente.AutoSize = true;
+            this.lbNomedoCliente.Location = new System.Drawing.Point(6, 16);
+            this.lbNomedoCliente.Name = "lbNomedoCliente";
+            this.lbNomedoCliente.Size = new System.Drawing.Size(38, 13);
+            this.lbNomedoCliente.TabIndex = 0;
+            this.lbNomedoCliente.Text = "Nome:";
             // 
             // gbSeleçãoListaCliente
             // 
@@ -181,8 +184,8 @@
         private System.Windows.Forms.Label lbTelefoneCliente;
         private System.Windows.Forms.Label lbNomedoCliente;
         private System.Windows.Forms.MaskedTextBox mtbTelefoneCliente;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox tbNomedoPet;
+        private System.Windows.Forms.TextBox tbNomedoCliente;
         private System.Windows.Forms.Button btnBuscarNome;
         private System.Windows.Forms.Button btnLimparCampos;
         private System.Windows.Forms.Button btnSalvarCliente;

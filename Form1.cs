@@ -30,7 +30,13 @@ namespace Box_house
 
         private void btnCadastrarClientes_Click(object sender, EventArgs e)
         {
-            
+            FormClientes formClientes = new FormClientes();
+            formClientes.ShowDialog();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
